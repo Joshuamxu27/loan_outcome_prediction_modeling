@@ -48,11 +48,12 @@ Class imbalance was addressed using weighted loss functions, and the final pipel
 
 Model performance was evaluated using ROC-AUC:
 
-| Model               | ROC-AUC Score |
-|---------------------|--------------|
-| XGBoost              | 0.6749       |
-| Random Forest         | 0.6693       |
-| Logistic Regression   | 0.6585       |
+| Model                 | ROC-AUC Score |
+|-----------------------|---------------|
+| [XGB trained on Colab](https://colab.research.google.com/drive/1RUBK-dV4890ye8sueWdcj5UBjl0-7iDo) | 0.7164 |
+| XGBoost               | 0.6749        |
+| Random Forest         | 0.6693        |
+| Logistic Regression   | 0.6585        |
 
 ## Future Work
 
