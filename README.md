@@ -47,7 +47,7 @@ Trained and evaluated three models on smaller chunks of the data to predict loan
 Class imbalance was handled with class weighting (`class_weight` for Logistic Regression and Random Forest, `scale_pos_weight` for XGBoost). The final pipeline was exported with Joblib.
 
 **6. Migration to Google Colab**
-Moved the project to Google Colab to train on the full dataset, using a chunking script written with Claude Sonnet to load the data. Reran the workflow end to end on the full data without the feature engineering step. The full-data XGBoost model reached a ROC-AUC of 0.7164.
+Moved the project to Google Colab to train on the full dataset, using a chunking script written with Claude Sonnet to load the data. Reran the workflow end to end on the full data without feature engineering. The full-data XGBoost model reached a ROC-AUC of 0.7164.
 
 **7. Hyperparameter Tuning**
 Tuned XGBoost with scikit-learn's halving search, using cross-validation on the training data only so the test set stayed untouched. The tuned model improved ROC-AUC from 0.7164 to 0.7171, a small gain that suggests the baseline settings were already close to optimal for these features.
