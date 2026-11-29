@@ -1,4 +1,4 @@
-# Loan Outcome Predictor
+# Loan Outcome Prediction Modeling
 
 Predicting loan defaults on the LendingClub dataset (2.6M+ records) with Logistic Regression, Random Forest, and XGBoost. The final XGBoost model, trained on the full dataset and tuned with a halving search, reaches a ROC-AUC of **0.7171**.
 
