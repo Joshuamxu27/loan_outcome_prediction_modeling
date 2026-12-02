@@ -4,7 +4,7 @@ Predicting loan defaults on the LendingClub dataset (2.6M+ records) with Logisti
 
 ## Overview
 
-The project began on a MacBook Air (M2) with the data stored in a PostgreSQL database, which allowed SQL practice and left room for future deployment as a served system. Early models trained on smaller chunks of the data reached a ROC-AUC of 0.6749. After migrating to Google Colab and adding a chunking script to load the data, the XGBoost model trained on the full dataset reached **0.7164**. Hyperparameter tuning with scikit-learn's halving search raised this to **0.7171** (+0.0007).
+The project began on a MacBook Air (M2) with the data stored in a PostgreSQL database, which allowed SQL practice and left room for future deployment as a served system. Early models trained on smaller chunks of the data reached a ROC-AUC of 0.6749. After migrating to [Google Colab](https://drive.google.com/drive/u/1/folders/1mmzyHiMPlDfJ8tvbIFGacx4qsT-y56Ov) and adding a chunking script to load the data, the XGBoost model trained on the full dataset reached **0.7164**. Hyperparameter tuning with scikit-learn's halving search raised this to **0.7171** (+0.0007).
 
 The script that loads the CSV into PostgreSQL and the chunking script used for full-data training were written with Claude Sonnet.
 
@@ -48,6 +48,8 @@ Class imbalance was handled with class weighting (`class_weight` for Logistic Re
 
 **6. Migration to Google Colab**
 Moved the project to Google Colab to train on the full dataset, using a chunking script written with Claude Sonnet to load the data. Reran the workflow end to end on the full data without feature engineering. The full-data XGBoost model reached a ROC-AUC of 0.7164.
+
+[Link to Google Colab project folder](https://drive.google.com/drive/u/1/folders/1mmzyHiMPlDfJ8tvbIFGacx4qsT-y56Ov)
 
 **7. Hyperparameter Tuning**
 Tuned XGBoost with scikit-learn's halving search, using cross-validation on the training data only so the test set stayed untouched. The tuned model improved ROC-AUC from 0.7164 to 0.7171, a small gain that suggests the baseline settings were already close to optimal for these features.
